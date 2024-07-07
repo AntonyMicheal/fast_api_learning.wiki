@@ -1,6 +1,6 @@
 
 
-# Learning FastAPI from Scratch
+# Learning FastAPI from Scratch : GET Request
 
 ## Virtual Environment
 
